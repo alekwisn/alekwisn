@@ -1,4 +1,4 @@
-Hi — I build backend services with a focus on clean structure and reliability.
+Hi - I build backend services with a focus on clean structure and reliability.
 
 - TypeScript / Node.js
 - REST APIs
